@@ -11,19 +11,19 @@ const featuredDishes = [
   {
     name: "Tagliatelle al Ragù",
     description: "48-hour Bolognese, 44 Farms beef, Mulino Marino pasta",
-    image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&q=80",
+    image: "/images/bolognese.jpg",
     alt: "Fresh tagliatelle pasta with Bolognese ragù",
   },
   {
     name: "Branzino al Forno",
     description: "Whole roasted sea bass, capers, olives, fingerling potatoes",
-    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=80",
+    image: "/images/branzino.png",
     alt: "Whole roasted Mediterranean sea bass",
   },
   {
     name: "Tiramisù della Casa",
     description: "House-made ladyfingers, Illy espresso, mascarpone — daily",
-    image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80",
+    image: "/images/tiramisu.jpeg",
     alt: "Classic tiramisù dessert",
   },
 ];
@@ -34,9 +34,10 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1920&q=80"
+          src="/images/restaurant-backdrop.webp"
           alt="Il Torchio restaurant interior — warm candlelit dining room"
           fill
+          sizes="100vw"
           className="object-cover"
           priority
         />
@@ -98,6 +99,14 @@ export default function HomePage() {
                 backgroundColor: "rgba(255,255,255,0.1)",
                 border: "1px solid rgba(242,234,216,0.3)",
               }}
+              onMouseEnter={(e) => {
+                (e.currentTarget as HTMLElement).style.backgroundColor = "var(--cream)";
+                (e.currentTarget as HTMLElement).style.color = "#111";
+              }}
+              onMouseLeave={(e) => {
+                (e.currentTarget as HTMLElement).style.backgroundColor = "rgba(255,255,255,0.1)";
+                (e.currentTarget as HTMLElement).style.color = "var(--cream)";
+              }}
             >
               View Menu
             </Link>
@@ -108,6 +117,7 @@ export default function HomePage() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2, duration: 0.6 }}
+          aria-hidden="true"
         >
           <motion.div
             animate={{ y: [0, 8, 0] }}
@@ -173,6 +183,7 @@ export default function HomePage() {
                     src={dish.image}
                     alt={dish.alt}
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
@@ -201,7 +212,7 @@ export default function HomePage() {
           >
             <Link
               href="/menu"
-              className="text-sm tracking-widest uppercase transition-colors"
+              className="inline-block py-3 text-sm tracking-widest uppercase transition-colors"
               style={{ color: "var(--gold)" }}
             >
               Explore the Full Menu →
@@ -219,12 +230,13 @@ export default function HomePage() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-60px" }}
-              className="relative aspect-[4/5] overflow-hidden"
+              className="relative w-full aspect-[4/3] max-h-[420px] overflow-hidden lg:aspect-[4/5] lg:max-h-none"
             >
               <Image
-                src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80"
-                alt="Hands rolling fresh pasta dough at Il Torchio"
+                src="/images/locally-sourced.png"
+                alt="Locally sourced Texas produce and ingredients used at Il Torchio"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
             </motion.div>

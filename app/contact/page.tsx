@@ -137,14 +137,14 @@ export default function ContactPage() {
               {/* Social */}
               <div className="flex gap-4 mb-8">
                 <a href="https://instagram.com/iltorchiowestlake" target="_blank" rel="noopener noreferrer" aria-label="Il Torchio on Instagram"
-                  className="transition-colors" style={{ color: "var(--cream-muted)" }}
+                  className="transition-colors p-3 -m-3" style={{ color: "var(--cream-muted)" }}
                   onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--gold)")}
                   onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream-muted)")}
                 >
                   <InstagramIcon size={20} />
                 </a>
                 <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Il Torchio on Facebook"
-                  className="transition-colors" style={{ color: "var(--cream-muted)" }}
+                  className="transition-colors p-3 -m-3" style={{ color: "var(--cream-muted)" }}
                   onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--gold)")}
                   onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream-muted)")}
                 >
@@ -170,6 +170,7 @@ export default function ContactPage() {
                 border: "1px solid var(--border)",
                 minHeight: "420px",
               }}
+              aria-hidden="true"
             >
               {/* SVG street grid decoration */}
               <svg
@@ -278,7 +279,7 @@ export default function ContactPage() {
                 </div>
                 <a
                   href="mailto:careers@iltorchio.com"
-                  className="flex items-center gap-2 mt-5 text-xs tracking-widest uppercase transition-colors"
+                  className="inline-flex items-center gap-2 mt-5 py-2 text-xs tracking-widest uppercase transition-colors"
                   style={{ color: "var(--gold)" }}
                   onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--gold-light)")}
                   onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--gold)")}

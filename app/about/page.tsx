@@ -66,13 +66,13 @@ export default function AboutPage() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-60px" }}
-              className="relative overflow-hidden"
-              style={{ aspectRatio: "3/4" }}
+              className="relative w-full aspect-[4/3] max-h-[420px] overflow-hidden lg:aspect-[3/4] lg:max-h-none"
             >
               <Image
-                src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80"
+                src="/images/marco.png"
                 alt="Chef Marco Ferretti, Owner and Executive Chef of Il Torchio"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
             </motion.div>
@@ -204,13 +204,13 @@ export default function AboutPage() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="relative overflow-hidden"
-              style={{ aspectRatio: "4/3" }}
+              className="relative w-full aspect-[4/3] max-h-[420px] overflow-hidden lg:max-h-none"
             >
               <Image
-                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80"
+                src="/images/restaurant-backdrop.webp"
                 alt="Il Torchio restaurant dining room interior"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
             </motion.div>

@@ -27,10 +27,6 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
     return () => { document.body.style.overflow = ""; };
   }, [menuOpen]);
@@ -51,7 +47,7 @@ export default function Navbar() {
             {/* Logo */}
             <Link
               href="/"
-              className="text-2xl italic"
+              className="text-3xl italic"
               style={{
                 fontFamily: "var(--font-playfair)",
                 color: "var(--gold)",
@@ -123,7 +119,7 @@ export default function Navbar() {
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
-              className="md:hidden p-2 transition-colors"
+              className="md:hidden p-3 transition-colors"
               style={{ color: "var(--cream)" }}
               onClick={() => setMenuOpen(!menuOpen)}
             >
@@ -158,6 +154,7 @@ export default function Navbar() {
                   fontFamily: "var(--font-playfair)",
                   color: isActive ? "var(--gold)" : "var(--cream)",
                 }}
+                onNavigate={() => setMenuOpen(false)}
               >
                 {link.label}
               </Link>

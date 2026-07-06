@@ -5,75 +5,75 @@ import { motion } from "framer-motion";
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&q=80",
-    alt: "Fresh tagliatelle pasta at Il Torchio",
+    src: "/images/bolognese.jpg",
+    alt: "Fresh tagliatelle pasta with Bolognese ragù",
     caption: "Tagliatelle al Ragù",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
+    src: "/images/restaurant-backdrop.webp",
     alt: "Il Torchio restaurant dining room interior",
     caption: "Il Torchio, Westlake",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80",
+    src: "/images/tiramisu.jpeg",
     alt: "Classic tiramisù dessert",
     caption: "Tiramisù della Casa",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
-    alt: "Fresh pasta being rolled by hand",
-    caption: "Made by Hand, Every Morning",
+    src: "/images/branzino.png",
+    alt: "Whole roasted Mediterranean sea bass",
+    caption: "Branzino al Forno",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1560508180-03f285f67ded?w=800&q=80",
-    alt: "Il Torchio cocktail",
+    src: "/images/fancy-cocktail-glass-drink.jpg",
+    alt: "Craft cocktail at Il Torchio",
     caption: "Il Torchio Negroni",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80",
-    alt: "Private dining table setting",
+    src: "/images/rest-pic.jpg",
+    alt: "Dining room at Il Torchio",
     caption: "Il Torchio, Westlake",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
-    alt: "Wood-fired flatbread from the kitchen",
-    caption: "From the Wood-Fired Station",
+    src: "/images/locally-sourced.png",
+    alt: "Locally sourced Texas produce and ingredients",
+    caption: "From Our Farmers",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80",
+    src: "/images/wine.jpg",
     alt: "Wine glasses at Il Torchio",
-    caption: "Il Torchio, Westlake",
+    caption: "The Wine Program",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80",
-    alt: "Sommelier pouring red wine",
-    caption: "The Wine Program",
+    src: "/images/salmon.jpg",
+    alt: "Pan-seared salmon dish at Il Torchio",
+    caption: "Salmone in Crosta",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
-    alt: "Plated dish at Il Torchio",
-    caption: "Il Torchio, Westlake",
+    src: "/images/restaurant-pic.jpg",
+    alt: "Interior view of Il Torchio",
+    caption: "The Dining Room",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=800&q=80",
-    alt: "Bruschetta appetizer",
-    caption: "From the Antipasti",
+    src: "/images/shrimp-scampi.jpg",
+    alt: "Shrimp scampi dish at Il Torchio",
+    caption: "Gamberi allo Scampi",
     tall: false,
   },
   {
-    src: "https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=800&q=80",
-    alt: "The bar at Il Torchio",
-    caption: "The Bar",
+    src: "/images/wine-2.jpg",
+    alt: "Bottles from the Il Torchio wine cellar",
+    caption: "From Our Cellar",
     tall: true,
   },
 ];
@@ -114,6 +114,7 @@ export default function GalleryPage() {
                   src={img.src}
                   alt={img.alt}
                   fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                 />
                 {/* Caption overlay */}

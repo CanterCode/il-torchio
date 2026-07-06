@@ -69,7 +69,7 @@ export default function PrivateDiningPage() {
               What&rsquo;s Included
             </h2>
           </motion.div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {[
               { icon: <Users size={28} />, title: "Dedicated Service Team", body: "Your own server and support staff for the entire evening, focused solely on your table." },
               { icon: <ChefHat size={28} />, title: "Custom Menu", body: "Chef Marco creates a personalized menu with you — dietary needs, preferences, and moments considered." },
@@ -84,7 +84,7 @@ export default function PrivateDiningPage() {
                 whileInView="visible"
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="p-7 border"
+                className="p-7 border w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
                 style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}
               >
                 <div className="mb-4" style={{ color: "var(--gold)" }}>

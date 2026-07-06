@@ -45,7 +45,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Il Torchio on Instagram"
-                className="transition-colors"
+                className="transition-colors p-3 -m-3"
                 style={{ color: "var(--cream-muted)" }}
                 onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--gold)")}
                 onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream-muted)")}
@@ -57,7 +57,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Il Torchio on Facebook"
-                className="transition-colors"
+                className="transition-colors p-3 -m-3"
                 style={{ color: "var(--cream-muted)" }}
                 onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--gold)")}
                 onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream-muted)")}
@@ -80,7 +80,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm transition-colors"
+                    className="inline-block py-2 text-sm transition-colors"
                     style={{ color: "var(--cream-muted)" }}
                     onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream)")}
                     onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--cream-muted)")}
